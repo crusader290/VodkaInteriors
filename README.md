@@ -3,6 +3,10 @@
 Makes buildings of Leonida enterable: add-on interiors for GTA VI (Xbox build 1.0.2.1) under PengVIn. The game loads them
 itself, with real doors and no loading screen. No stock file is replaced.
 
+**This fork adds VODKA:** [`vodka-mod/`](vodka-mod/README.md) is the same loader as a [VISE](https://github.com/letilav0/VISE)
+plugin, so the same interiors load under VODKA on Windows. Players: [vodka-mod/PLAYERS.md](vodka-mod/PLAYERS.md).
+Upstream, for PengVIn: [PhialsBasement/vi-interiors](https://github.com/PhialsBasement/vi-interiors).
+
 - **Play:** install a release (its README says how). [The interiors](interiors/README.md).
 - **Contribute:** [CONTRIBUTING.md](CONTRIBUTING.md), or give your agent [AGENTS.md](AGENTS.md). An interior is one JSON file.
 - **Look into the game's files:** [OpenVI](https://github.com/PhialsBasement/OpenVI), which the builder here runs on.
